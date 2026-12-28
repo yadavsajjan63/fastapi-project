@@ -1,0 +1,18 @@
+from fastapi import FastAPI
+
+app = FastAPI()
+
+@app.get('/')
+def home():
+	return {'msg': 'its home'}
+
+@app.get('/student/{r}')
+def student_by_rollno(r: int):
+	if(r == 93):
+		return {
+                	'rollno': 93,
+                	'div': 'A',
+               	        'marks': 92.55
+       		 }
+	else:
+		return {"error": "no student found for rollno"}
