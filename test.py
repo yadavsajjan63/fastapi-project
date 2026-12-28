@@ -22,11 +22,12 @@ def check():
 @app.get("/mdshaikh")
 def md():
 	return {'mdshaikh': 'abhyas kr bhava aapl avgd aahe'}
-@app.get('bros/{n}')
+@app.get('/bros/{n}')
 def bros(n: str):
-	if(str == 'pranay'):
+	x = n.strip().lower()
+	if(n == 'pranay'):
 		return {'bro': 'hello Pranay bhai'}
-	elif (str == 'suraj'):
+	elif (n == 'suraj'):
                 return {'bro': 'hello suraj  bhai'}
 	else:
 		return{'error': 'bro is absent'}}
