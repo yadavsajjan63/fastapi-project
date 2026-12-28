@@ -25,9 +25,9 @@ def md():
 @app.get('/bros/{n}')
 def bros(n: str):
 	x = n.strip().lower()
-	if(n == 'pranay'):
+	if(x == 'pranay'):
 		return {'bro': 'hello Pranay bhai'}
-	elif (n == 'suraj'):
+	elif (x == 'suraj'):
                 return {'bro': 'hello suraj  bhai'}
 	else:
-		return{'error': 'bro is absent'}}
+		return{'error': 'bro is absent'}
