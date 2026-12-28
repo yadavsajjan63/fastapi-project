@@ -16,3 +16,6 @@ def student_by_rollno(r: int):
        		 }
 	else:
 		return {"error": "no student found for rollno"}
+@app.get('/check')
+def check():
+	return {'msg': 'check successful'}
