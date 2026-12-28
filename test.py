@@ -31,3 +31,6 @@ def bros(n: str):
                 return {'bro': 'hello suraj  bhai'}
 	else:
 		return{'error': 'bro is absent'}
+@app.get('/shr'):
+def shr():
+	return {'msg for op girl':'you are overpowered'}
