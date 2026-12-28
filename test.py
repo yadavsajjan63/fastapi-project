@@ -19,3 +19,6 @@ def student_by_rollno(r: int):
 @app.get('/check')
 def check():
 	return {'msg': 'check successful'}
+@app.get("/mdshaikh")
+def md():
+	return {'mdshaikh': 'abhyas kr bhava aapl avgd aahe'}
